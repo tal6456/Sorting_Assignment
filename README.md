@@ -1,6 +1,6 @@
 # Data Structures - Assignment 1
 
-**Student Name:** Tal Rochberg
+**Student Name:** Tal Rochberg 208871996
 
 ## Selected Algorithms
 For this assignment, I chose the following sorting algorithms to compare different time complexities and behaviors under various conditions:
